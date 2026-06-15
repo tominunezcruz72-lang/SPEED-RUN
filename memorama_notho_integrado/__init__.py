@@ -1,0 +1,1 @@
+from .memorama_notho import lanzar_memorama_notho

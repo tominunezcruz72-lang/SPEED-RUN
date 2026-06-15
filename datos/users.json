@@ -1,0 +1,44 @@
+{
+    "Angel@gmail.com": {
+        "correo": "Angel@gmail.com",
+        "nombre": "Angel",
+        "fecha": "2026-05-30 19:46:11",
+        "partidas_jugadas": 2,
+        "mejor_puntaje": 400
+    },
+    "DAJIDHJKAS@GMAIL.COM": {
+        "correo": "DAJIDHJKAS@GMAIL.COM",
+        "nombre": "DAJIDHJKAS",
+        "fecha": "2026-06-01 09:29:38",
+        "partidas_jugadas": 0,
+        "mejor_puntaje": 0
+    },
+    "KASDJ@GMAIL.COM": {
+        "correo": "KASDJ@GMAIL.COM",
+        "nombre": "KASDJ",
+        "fecha": "2026-06-01 09:30:26",
+        "partidas_jugadas": 0,
+        "mejor_puntaje": 0
+    },
+    "ÑDKLA@GMAIL.COM": {
+        "correo": "ÑDKLA@GMAIL.COM",
+        "nombre": "ÑDKLA",
+        "fecha": "2026-06-01 09:31:46",
+        "partidas_jugadas": 0,
+        "mejor_puntaje": 0
+    },
+    "sgdf@gmail.com": {
+        "correo": "sgdf@gmail.com",
+        "nombre": "sgdf",
+        "fecha": "2026-06-03 13:25:29",
+        "partidas_jugadas": 0,
+        "mejor_puntaje": 0
+    },
+    "a@gmail.com": {
+        "correo": "a@gmail.com",
+        "nombre": "a",
+        "fecha": "2026-06-03 13:30:42",
+        "partidas_jugadas": 0,
+        "mejor_puntaje": 0
+    }
+}

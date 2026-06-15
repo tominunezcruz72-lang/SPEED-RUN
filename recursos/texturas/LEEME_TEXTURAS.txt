@@ -1,0 +1,12 @@
+Coloca aquí texturas generales del juego.
+
+Subcarpetas:
+rpg/
+run_gun/
+tiles/
+ui/
+personajes/
+enemigos/
+
+Usa esta carpeta para:
+pasto, tierra, piedra, madera, puertas, bloques especiales, agua, marcos de UI, etc.

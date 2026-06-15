@@ -1,0 +1,17 @@
+{
+    "musica": true,
+    "efectos": true,
+    "musica_activa": true,
+    "efectos_activos": true,
+    "volumen_musica": 60,
+    "volumen_efectos": 70,
+    "pantalla_completa": false,
+    "mostrar_fps": false,
+    "mostrar_minimapa": true,
+    "dificultad": "Normal",
+    "tamano_texto": "Normal",
+    "usar_fondos_personalizados": true,
+    "usar_texturas_personalizadas": true,
+    "velocidad_texto": "Normal",
+    "modo_encabezado": "Simple"
+}

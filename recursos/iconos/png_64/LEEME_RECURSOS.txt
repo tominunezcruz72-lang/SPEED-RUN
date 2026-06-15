@@ -1,0 +1,25 @@
+COLOCA AQUÍ TUS IMÁGENES PNG CON ESTOS NOMBRES:
+
+- logo_natho.png
+- login_ilustracion.png
+- icono_puntaje.png
+- icono_partidas.png
+- icono_competencia.png
+- competencia_local.png
+- categoria_saludos.png
+- categoria_numeros.png
+- categoria_colores.png
+- categoria_animales.png
+- categoria_general.png
+- avatar_jugador.png
+- icono_tiempo.png
+- icono_puntos.png
+- icono_preguntas.png
+- icono_pregunta.png
+- retro_correcto.png
+- retro_incorrecto.png
+- resultado_trofeo.png
+- trofeo_competencia.png
+- avatar_perfil.png
+- icono_historial.png
+codemasters_icono.ico

@@ -1,0 +1,127 @@
+{
+  "personaje": "Mekune",
+  "version": "sprites_funcionales_v1",
+  "sprite_size_default": "128x128",
+  "frames": {
+    "mekune_idle_front.png": {
+      "default": "recursos/sprites/mekune_idle_front.png",
+      "size_128": "recursos/sprites/mekune_128/mekune_idle_front.png",
+      "size_64": "recursos/sprites/mekune_64/mekune_idle_front.png",
+      "full": "recursos/sprites/mekune_full/mekune_idle_front.png"
+    },
+    "mekune_idle_back.png": {
+      "default": "recursos/sprites/mekune_idle_back.png",
+      "size_128": "recursos/sprites/mekune_128/mekune_idle_back.png",
+      "size_64": "recursos/sprites/mekune_64/mekune_idle_back.png",
+      "full": "recursos/sprites/mekune_full/mekune_idle_back.png"
+    },
+    "mekune_idle_left.png": {
+      "default": "recursos/sprites/mekune_idle_left.png",
+      "size_128": "recursos/sprites/mekune_128/mekune_idle_left.png",
+      "size_64": "recursos/sprites/mekune_64/mekune_idle_left.png",
+      "full": "recursos/sprites/mekune_full/mekune_idle_left.png"
+    },
+    "mekune_idle_right.png": {
+      "default": "recursos/sprites/mekune_idle_right.png",
+      "size_128": "recursos/sprites/mekune_128/mekune_idle_right.png",
+      "size_64": "recursos/sprites/mekune_64/mekune_idle_right.png",
+      "full": "recursos/sprites/mekune_full/mekune_idle_right.png"
+    },
+    "mekune_walk_front_01.png": {
+      "default": "recursos/sprites/mekune_walk_front_01.png",
+      "size_128": "recursos/sprites/mekune_128/mekune_walk_front_01.png",
+      "size_64": "recursos/sprites/mekune_64/mekune_walk_front_01.png",
+      "full": "recursos/sprites/mekune_full/mekune_walk_front_01.png"
+    },
+    "mekune_walk_front_02.png": {
+      "default": "recursos/sprites/mekune_walk_front_02.png",
+      "size_128": "recursos/sprites/mekune_128/mekune_walk_front_02.png",
+      "size_64": "recursos/sprites/mekune_64/mekune_walk_front_02.png",
+      "full": "recursos/sprites/mekune_full/mekune_walk_front_02.png"
+    },
+    "mekune_walk_front_03.png": {
+      "default": "recursos/sprites/mekune_walk_front_03.png",
+      "size_128": "recursos/sprites/mekune_128/mekune_walk_front_03.png",
+      "size_64": "recursos/sprites/mekune_64/mekune_walk_front_03.png",
+      "full": "recursos/sprites/mekune_full/mekune_walk_front_03.png"
+    },
+    "mekune_walk_front_04.png": {
+      "default": "recursos/sprites/mekune_walk_front_04.png",
+      "size_128": "recursos/sprites/mekune_128/mekune_walk_front_04.png",
+      "size_64": "recursos/sprites/mekune_64/mekune_walk_front_04.png",
+      "full": "recursos/sprites/mekune_full/mekune_walk_front_04.png"
+    },
+    "mekune_walk_back_01.png": {
+      "default": "recursos/sprites/mekune_walk_back_01.png",
+      "size_128": "recursos/sprites/mekune_128/mekune_walk_back_01.png",
+      "size_64": "recursos/sprites/mekune_64/mekune_walk_back_01.png",
+      "full": "recursos/sprites/mekune_full/mekune_walk_back_01.png"
+    },
+    "mekune_walk_back_02.png": {
+      "default": "recursos/sprites/mekune_walk_back_02.png",
+      "size_128": "recursos/sprites/mekune_128/mekune_walk_back_02.png",
+      "size_64": "recursos/sprites/mekune_64/mekune_walk_back_02.png",
+      "full": "recursos/sprites/mekune_full/mekune_walk_back_02.png"
+    },
+    "mekune_walk_back_03.png": {
+      "default": "recursos/sprites/mekune_walk_back_03.png",
+      "size_128": "recursos/sprites/mekune_128/mekune_walk_back_03.png",
+      "size_64": "recursos/sprites/mekune_64/mekune_walk_back_03.png",
+      "full": "recursos/sprites/mekune_full/mekune_walk_back_03.png"
+    },
+    "mekune_walk_back_04.png": {
+      "default": "recursos/sprites/mekune_walk_back_04.png",
+      "size_128": "recursos/sprites/mekune_128/mekune_walk_back_04.png",
+      "size_64": "recursos/sprites/mekune_64/mekune_walk_back_04.png",
+      "full": "recursos/sprites/mekune_full/mekune_walk_back_04.png"
+    },
+    "mekune_walk_left_01.png": {
+      "default": "recursos/sprites/mekune_walk_left_01.png",
+      "size_128": "recursos/sprites/mekune_128/mekune_walk_left_01.png",
+      "size_64": "recursos/sprites/mekune_64/mekune_walk_left_01.png",
+      "full": "recursos/sprites/mekune_full/mekune_walk_left_01.png"
+    },
+    "mekune_walk_left_02.png": {
+      "default": "recursos/sprites/mekune_walk_left_02.png",
+      "size_128": "recursos/sprites/mekune_128/mekune_walk_left_02.png",
+      "size_64": "recursos/sprites/mekune_64/mekune_walk_left_02.png",
+      "full": "recursos/sprites/mekune_full/mekune_walk_left_02.png"
+    },
+    "mekune_walk_left_03.png": {
+      "default": "recursos/sprites/mekune_walk_left_03.png",
+      "size_128": "recursos/sprites/mekune_128/mekune_walk_left_03.png",
+      "size_64": "recursos/sprites/mekune_64/mekune_walk_left_03.png",
+      "full": "recursos/sprites/mekune_full/mekune_walk_left_03.png"
+    },
+    "mekune_walk_left_04.png": {
+      "default": "recursos/sprites/mekune_walk_left_04.png",
+      "size_128": "recursos/sprites/mekune_128/mekune_walk_left_04.png",
+      "size_64": "recursos/sprites/mekune_64/mekune_walk_left_04.png",
+      "full": "recursos/sprites/mekune_full/mekune_walk_left_04.png"
+    },
+    "mekune_walk_right_01.png": {
+      "default": "recursos/sprites/mekune_walk_right_01.png",
+      "size_128": "recursos/sprites/mekune_128/mekune_walk_right_01.png",
+      "size_64": "recursos/sprites/mekune_64/mekune_walk_right_01.png",
+      "full": "recursos/sprites/mekune_full/mekune_walk_right_01.png"
+    },
+    "mekune_walk_right_02.png": {
+      "default": "recursos/sprites/mekune_walk_right_02.png",
+      "size_128": "recursos/sprites/mekune_128/mekune_walk_right_02.png",
+      "size_64": "recursos/sprites/mekune_64/mekune_walk_right_02.png",
+      "full": "recursos/sprites/mekune_full/mekune_walk_right_02.png"
+    },
+    "mekune_walk_right_03.png": {
+      "default": "recursos/sprites/mekune_walk_right_03.png",
+      "size_128": "recursos/sprites/mekune_128/mekune_walk_right_03.png",
+      "size_64": "recursos/sprites/mekune_64/mekune_walk_right_03.png",
+      "full": "recursos/sprites/mekune_full/mekune_walk_right_03.png"
+    },
+    "mekune_walk_right_04.png": {
+      "default": "recursos/sprites/mekune_walk_right_04.png",
+      "size_128": "recursos/sprites/mekune_128/mekune_walk_right_04.png",
+      "size_64": "recursos/sprites/mekune_64/mekune_walk_right_04.png",
+      "full": "recursos/sprites/mekune_full/mekune_walk_right_04.png"
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+    "Jugador": {
+        "max_desbloqueado": 0,
+        "completadas": [],
+        "puntos": 465,
+        "aciertos": 2,
+        "errores": 7,
+        "nivel_exp": 1,
+        "xp": 45
+    }
+}

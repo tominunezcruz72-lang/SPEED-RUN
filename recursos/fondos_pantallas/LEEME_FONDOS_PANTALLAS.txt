@@ -1,0 +1,28 @@
+Coloca aquí los fondos personalizados de cada pantalla.
+
+Nombres reconocidos automáticamente:
+inicio.png
+login.png
+dashboard.png
+registro_competencia.png
+categorias.png
+turno.png
+instrucciones.png
+pregunta.png
+retroalimentacion.png
+resultados.png
+resultados_competencia.png
+perfil.png
+historial.png
+creditos.png
+configuracion.png
+introduccion.png
+
+También acepta .jpg, .jpeg, .webp y .gif con el mismo nombre.
+
+Tamaño recomendado:
+1200 x 720 px
+
+Ejemplo:
+Si colocas recursos/fondos_pantallas/dashboard.png,
+esa imagen será el fondo de la pantalla Dashboard.

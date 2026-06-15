@@ -1,0 +1,18 @@
+{
+    "inicio": "inicio.png",
+    "login": "login.png",
+    "dashboard": "dashboard.png",
+    "registro_competencia": "registro_competencia.png",
+    "categorias": "categorias.png",
+    "turno": "turno.png",
+    "instrucciones": "instrucciones.png",
+    "pregunta": "pregunta.png",
+    "retroalimentacion": "retroalimentacion.png",
+    "resultados": "resultados.png",
+    "resultados_competencia": "resultados_competencia.png",
+    "perfil": "perfil.png",
+    "historial": "historial.png",
+    "creditos": "creditos.png",
+    "configuracion": "configuracion.png",
+    "introduccion": "introduccion.png"
+}

@@ -1,0 +1,9 @@
+{
+    "musica_activa": true,
+    "volumen": 35,
+    "sonidos_ui": true,
+    "alto_contraste": false,
+    "tamano_texto": "Normal",
+    "mostrar_ayuda_inicio": true,
+    "confirmar_salidas": true
+}

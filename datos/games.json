@@ -1,0 +1,84 @@
+[
+    {
+        "fecha": "2026-05-30 20:54:11",
+        "modo": "individual",
+        "usuario": "Angel@gmail.com",
+        "categoria": "Vocabulario general",
+        "puntaje": 400,
+        "aciertos": 4,
+        "total": 5,
+        "respuestas": [
+            {
+                "pregunta": "¿Para qué sirve practicar vocabulario general?",
+                "respuesta": "Para ampliar palabras comunes",
+                "correcta": "Para ampliar palabras comunes",
+                "es_correcta": true
+            },
+            {
+                "pregunta": "¿Cuál palabra puede ser vocabulario general?",
+                "respuesta": "casa",
+                "correcta": "casa",
+                "es_correcta": true
+            },
+            {
+                "pregunta": "¿Cuál palabra puede ser vocabulario general?",
+                "respuesta": "cinco",
+                "correcta": "casa",
+                "es_correcta": false
+            },
+            {
+                "pregunta": "¿Dónde pondrías palabras como familia, escuela o trabajo?",
+                "respuesta": "Vocabulario general",
+                "correcta": "Vocabulario general",
+                "es_correcta": true
+            },
+            {
+                "pregunta": "¿Qué palabra se relaciona con líquido vital?",
+                "respuesta": "agua",
+                "correcta": "agua",
+                "es_correcta": true
+            }
+        ]
+    },
+    {
+        "fecha": "2026-05-30 23:53:15",
+        "modo": "individual",
+        "usuario": "Angel@gmail.com",
+        "categoria": "Números",
+        "puntaje": 0,
+        "aciertos": 0,
+        "total": 5,
+        "respuestas": [
+            {
+                "pregunta": "¿Cómo se dice “dos”?",
+                "respuesta": "Sin respuesta",
+                "correcta": "yoho",
+                "es_correcta": false
+            },
+            {
+                "pregunta": "¿Qué número representa “hñu”?",
+                "respuesta": "uno",
+                "correcta": "tres",
+                "es_correcta": false
+            },
+            {
+                "pregunta": "¿Qué número representa “hñu”?",
+                "respuesta": "uno",
+                "correcta": "tres",
+                "es_correcta": false
+            },
+            {
+                "pregunta": "¿Qué número representa “hñu”?",
+                "respuesta": "cinco",
+                "correcta": "tres",
+                "es_correcta": false
+            },
+            {
+                "pregunta": "¿Cómo se dice “dos”?",
+                "respuesta": "r´ët´a",
+                "correcta": "yoho",
+                "es_correcta": false
+            }
+        ]
+    }
+]

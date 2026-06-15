@@ -1,0 +1,85 @@
+[
+    {
+        "fecha": "2026-06-01 08:47:43",
+        "modo": "competencia_local",
+        "usuario": "Angel@gmail.com",
+        "categoria": "Números",
+        "jugador_1": {
+            "nombre": "Angel",
+            "puntaje": 200,
+            "aciertos": 2,
+            "total": 5,
+            "respuestas": [
+                {
+                    "pregunta": "En hñähñu/ñätho, ¿qué número representa “n´a”?",
+                    "respuesta": "tres",
+                    "correcta": "uno",
+                    "es_correcta": false
+                },
+                {
+                    "pregunta": "¿Qué número sigue después de “goho”?",
+                    "respuesta": "yoho",
+                    "correcta": "küt´a",
+                    "es_correcta": false
+                },
+                {
+                    "pregunta": "¿Cómo se dice “dos”?",
+                    "respuesta": "r´ët´a",
+                    "correcta": "yoho",
+                    "es_correcta": false
+                },
+                {
+                    "pregunta": "En hñähñu/ñätho, ¿qué número representa “n´a”?",
+                    "respuesta": "uno",
+                    "correcta": "uno",
+                    "es_correcta": true
+                },
+                {
+                    "pregunta": "En hñähñu/ñätho, ¿qué número representa “n´a”?",
+                    "respuesta": "uno",
+                    "correcta": "uno",
+                    "es_correcta": true
+                }
+            ]
+        },
+        "jugador_2": {
+            "nombre": "Daniel",
+            "puntaje": 200,
+            "aciertos": 2,
+            "total": 5,
+            "respuestas": [
+                {
+                    "pregunta": "En hñähñu/ñätho, ¿qué número representa “n´a”?",
+                    "respuesta": "uno",
+                    "correcta": "uno",
+                    "es_correcta": true
+                },
+                {
+                    "pregunta": "¿Qué número sigue después de “goho”?",
+                    "respuesta": "n´a",
+                    "correcta": "küt´a",
+                    "es_correcta": false
+                },
+                {
+                    "pregunta": "¿Cómo se dice “dos”?",
+                    "respuesta": "r´ët´a",
+                    "correcta": "yoho",
+                    "es_correcta": false
+                },
+                {
+                    "pregunta": "En hñähñu/ñätho, ¿qué número representa “n´a”?",
+                    "respuesta": "tres",
+                    "correcta": "uno",
+                    "es_correcta": false
+                },
+                {
+                    "pregunta": "En hñähñu/ñätho, ¿qué número representa “n´a”?",
+                    "respuesta": "uno",
+                    "correcta": "uno",
+                    "es_correcta": true
+                }
+            ]
+        },
+        "ganador": "Empate"
+    }
+]

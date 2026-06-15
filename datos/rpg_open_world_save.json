@@ -1,0 +1,57 @@
+{
+    "Jugador": {
+        "x": 6784,
+        "y": 4282,
+        "hp": 140,
+        "nivel": 1,
+        "xp": 80,
+        "aciertos": 2,
+        "errores": 0,
+        "puntos": 240,
+        "inventario": {
+            "Tamal": 0,
+            "Agua": 0,
+            "Maíz": 0,
+            "Nopal": 0
+        },
+        "animales_domesticados": [],
+        "comidas_tomadas": [],
+        "quests": {
+            "q_saludos": {
+                "aceptada": false,
+                "completada": false,
+                "progreso": 0
+            },
+            "q_taxhimay": {
+                "aceptada": false,
+                "completada": false,
+                "progreso": 0
+            },
+            "q_glifos": {
+                "aceptada": false,
+                "completada": false,
+                "progreso": 0
+            },
+            "q_monte": {
+                "aceptada": false,
+                "completada": false,
+                "progreso": 0
+            },
+            "q_templo": {
+                "aceptada": false,
+                "completada": false,
+                "progreso": 0
+            },
+            "q_alimento": {
+                "aceptada": false,
+                "completada": false,
+                "progreso": 0
+            },
+            "q_animales": {
+                "aceptada": false,
+                "completada": false,
+                "progreso": 0
+            }
+        }
+    }
+}
